@@ -57,7 +57,7 @@ Make it as fast as you can. I will time it at time scale 1 on my machine, which 
 
 Your program must also work well in settings other than the standard one. I will run it with other rates (`--rate`, the number of calls per second the page service accepts, explained in the background above), on fewer cores, and on other sets of the PDFs (for example only one of them), and compare each run with `Sequential`'s result for the same input. Do not tune your program to one machine or one rate.
 
-`Parallel.java` comes with the argument parsing done; replace the exception with your implementation. You may add classes in the package `edu.yu.parallel`.
+`Parallel.java` comes with the argument parsing done; replace the exception with your implementation. You may add classes in the package `edu.yu.parallel` or in subpackages of it that you create (not in `edu.yu.parallel.cookbook`).
 
 ## Rules
 
@@ -117,4 +117,4 @@ You may use AI assistants. If you do, tell me in `DESIGN.md` which ones and what
 
 - All submitted assignments must be checked into the [YU GitHub system](https://github.com/Yeshiva-University-CS), into the **PP-COM3820** branch that you created for this course.
 - This assignment will be checked into the `/assignment-3` folder. That is, your `pom.xml` file will be in this directory, and so will your `DESIGN.md`.
-- Put all your code in the package `edu.yu.parallel`.
+- Put all your code in `edu.yu.parallel` or a subpackage of it (other than `edu.yu.parallel.cookbook`).
