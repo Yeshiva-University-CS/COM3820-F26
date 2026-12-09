@@ -112,3 +112,9 @@ You may use AI assistants. If you do, tell me in `DESIGN.md` which ones and what
 - Performance: wall time at time scale 1 on my machine in the standard setting (rate 40, 20 cores, both PDFs), the median of several runs. Full credit at 25 s or less, decreasing evenly to no credit at 60 s.
 - Rules: I check them in the code; breaking a rule can cost the performance score or more.
 - Write-up: `DESIGN.md`, as above.
+
+## Submission
+
+- All submitted assignments must be checked into the [YU GitHub system](https://github.com/Yeshiva-University-CS), into the **PP-COM3820** branch that you created for this course.
+- This assignment will be checked into the `/assignment-3` folder. That is, your `pom.xml` file will be in this directory, and so will your `DESIGN.md`.
+- Put all your code in the package `edu.yu.parallel`.
