@@ -16,7 +16,7 @@ import org.apache.commons.lang3.NotImplementedException;
  * <p>Make it as fast as you can. The output (index hash and duplicate pairs) must be the same as
  * Sequential's. See the assignment's rules for what you may and may not use.
  *
- * <p>Run (from the {@code recipe-db} folder, after {@code mvn package}):
+ * <p>Run (from the {@code assignment-3} folder, after {@code mvn package}):
  * {@code java -cp target/recipe-db-1.0.jar edu.yu.parallel.Parallel [--rate R] [--time-scale S] [--dump FILE] PDF...}.
  * The time scale multiplies the page service's delays and its rate limit: 1 is the real setting
  * (a sequential run takes about 7 minutes), 0 removes delays and the limit. Develop at 0 or 0.1;

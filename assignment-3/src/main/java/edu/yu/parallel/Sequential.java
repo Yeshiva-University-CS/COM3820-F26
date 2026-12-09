@@ -26,7 +26,7 @@ import java.util.Map;
  * whole recipes and number them, build the index (one sorted list of entries), dump it, find
  * near-duplicates.
  *
- * <p>Run (from the {@code recipe-db} folder, after {@code mvn package}):
+ * <p>Run (from the {@code assignment-3} folder, after {@code mvn package}):
  * {@code java -cp target/recipe-db-1.0.jar edu.yu.parallel.Sequential [--rate R] [--time-scale S] [--dump FILE] PDF...}.
  * At time scale 1 it takes about 7 minutes.
  */

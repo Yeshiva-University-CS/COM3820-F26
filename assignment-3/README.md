@@ -15,7 +15,7 @@ I am giving you `Sequential.java`, which builds the whole database correctly, on
 ## What I am giving you
 
 ```
-recipe-db/
+assignment-3/
   pom.xml
   src/main/java/edu/yu/parallel/
     Sequential.java          the sequential pipeline (do not change)
@@ -27,7 +27,7 @@ recipe-db/
                              the library's unit tests
 ```
 
-The two PDFs are not in the repository; download them from the course page and keep them outside `recipe-db/`.
+The two PDFs are not in the repository; download them from the course page and keep them outside `assignment-3/`.
 
 ### What the program does
 
@@ -73,7 +73,7 @@ Your program must also work well in settings other than the standard one. I will
 
 ## Building and running
 
-You need Java 21 and Maven. In `recipe-db/`:
+You need Java 21 and Maven. In `assignment-3/`:
 
 ```bash
 mvn package
@@ -90,7 +90,7 @@ java -cp target/recipe-db-1.0.jar edu.yu.parallel.Parallel   [--rate R] [--time-
 
 ## Write-up
 
-Submit `DESIGN.md` in `recipe-db/` with:
+Submit `DESIGN.md` in `assignment-3/` with:
 
 - your design for each step: what you parallelized, how, and why; and for steps you left sequential, why;
 - these measurements, all at time scale 1, with your explanation of each result:
