@@ -1,0 +1,4 @@
+target/
+*.dump
+recipe-report/*.pdf
+*.report
